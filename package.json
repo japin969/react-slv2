@@ -9,7 +9,7 @@
   "keywords": [],
   "type": "commonjs",
   "dependencies": {
-    "@sparticuz/chromium": "^158.0.1",
+    "@sparticuz/chromium-min": "^158.0.1",
     "puppeteer-core": "^26.1.0",
     "puppeteer-extra": "^3.3.6",
     "puppeteer-extra-plugin-stealth": "^2.11.2"
